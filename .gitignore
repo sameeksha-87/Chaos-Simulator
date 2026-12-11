@@ -1,0 +1,18 @@
+@"
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+
+# Environment variables
+.env
+
+# Local workspace repos cloned for testing
+workspace/*
+!workspace/.gitkeep
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+"@ | Out-File -Encoding utf8 .gitignore
